@@ -1,0 +1,153 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../data/site';
+
+const title = '石門大草坪旅遊地圖｜龍潭五條半日路線、交通與停留時間';
+const description = '從桃園龍潭石門大草坪選一條半日路線，對照十一份、三坑和水庫的相對位置，查每站停留、轉乘、推車限制與壩區管制。';
+const canonical = 'https://shimengreatlawn.com/longtan-route-map';
+---
+<!doctype html>
+<html lang={site.lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" hreflang={site.lang} href={canonical} />
+  <link rel="icon" href="/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content={site.locale} />
+  <meta property="og:image" content={site.url + '/images/og-shimen-great-lawn.jpg'} />
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳至主要內容</a>
+<Header />
+<main id="main-content" class="container-shell">
+  <p><a href="/">石門大草坪</a>　／　桃園龍潭</p>
+  <h1>石門大草坪旅遊地圖<br />龍潭五條半日路線</h1>
+  <p>只想散步，留在十一份就能看老宿舍和土地公廟。想拍水庫，記得把壩頂另設一站。帶孩子先選能隨時收隊的路段，愛觀察溪岸或客庄街屋則往三坑走。一次挑一條，省下來回找停車位的時間。</p>
+  <nav aria-label="五條路線文字索引" id="choices">
+    <h2>今天想怎麼走？</h2>
+    <a href="#line-A" style="border-left:6px solid #923f28"><strong>A　人文線 · 1.5–2 小時</strong><span>十一份觀光文化園區 → 石門大草坪 → 集福宮與老榕樹</span></a>
+    <a href="#line-B" style="border-left:6px solid #216342"><strong>B　生態線 · 2.5–3.5 小時</strong><span>石門大草坪 → 大平紅橋 → 三坑自然生態公園</span></a>
+    <a href="#line-C" style="border-left:6px solid #195d88"><strong>C　水景線 · 3.5–4.5 小時</strong><span>龍潭觀光大池 → 石門大草坪 → 石門水庫壩頂</span></a>
+    <a href="#line-D" style="border-left:6px solid #784587"><strong>D　親子線 · 2.5–3.5 小時</strong><span>龍潭觀光大池 → 十一份觀光文化園區 → 石門大草坪</span></a>
+    <a href="#line-E" style="border-left:6px solid #865100"><strong>E　鄉野線 · 3–4 小時</strong><span>三坑老街 → 三坑自然生態公園 → 大平紅橋</span></a>
+  </nav>
+  <figure>
+    <figcaption>北方在上。手機可左右滑動看圖，鍵盤可用 Tab 選取後按左右鍵。圖下有各站詳情。</figcaption>
+    <div class="map" tabindex="0" role="region" aria-label="龍潭五線圖，可橫向捲動">
+      <img src="/longtan-route-map.svg" alt="龍潭大池在十一份西北，三坑老街與生態公園在東北，大平紅橋在東南，石門水庫壩頂在更南方。五線站序見上方文字索引。" width="660" height="800" />
+    </div>
+  </figure>
+  <p>時間從首站算到末站，含短休與移動緩衝。跨區以自駕或預約車接送估算，按各景點入口分段抓時間，並非實測車程，未計從外地來回、塞車和候車。若要回十一份取車，另留至少一段回程時間。</p>
+  <p>想按天數安排，也可以看<a href="/guides/shiyifen-half-day">十一份半日遊</a>與<a href="/#plans">首頁遊覽方案</a>。</p>
+  <section id="line-A">
+    <strong style="color:#923f28">A　人文線 · 1.5–2 小時</strong>
+    <h2>跟著水庫工程師回家</h2>
+    <p>想聽地方故事又不想換車，就把早晨留在十一份。先看住的地方，再看上班的地方，最後到老樹下找「掌牛伯公」。</p>
+    <ol>
+      <li><a href="/attractions/shiyifen-cultural-park">十一份觀光文化園區</a><br />上午從老宿舍街廓起走，留 25–35 分鐘。沿公共道路看屋簷和庭院的間距，外觀散步免預約，展間另查開放日。</li>
+      <li><a href="/#visit">石門大草坪</a><br />步行約 5–15 分鐘到草坪，留 25–35 分鐘。背向街屋看辦公大樓，想像當年從宿舍走來上班的距離。一般散步免費。</li>
+      <li><a href="/#story">集福宮與老榕樹</a><br />沿草坪外緣走約 3–8 分鐘，午前留 10–15 分鐘看廟與榕樹。廟外停留免預約，避開參拜動線，拍人先徵求同意。</li>
+    </ol>
+    <p>搭車者先記好北水局回程站位。若只剩半小時，就留在草坪和廟前，別趕進宿舍巷弄。</p>
+    <p><a href="https://www.wra.gov.tw/epaper/Article_Detail.aspx?n=30173&amp;s=4126&amp;sms=9942">水利署的掌牛伯公故事</a>　<a href="#choices">回選線表 ↑</a></p>
+  </section>
+  <section id="line-B">
+    <strong style="color:#216342">B　生態線 · 2.5–3.5 小時</strong>
+    <h2>從短草走到溪岸與生態湖</h2>
+    <p>喜歡觀察植物的人可帶一本小筆記，分三欄畫下草地、橋邊和湖畔的葉形。全程只從開放路面觀察。</p>
+    <ol>
+      <li><a href="/#visit">石門大草坪</a><br />晨間由大草坪起步，留 25–35 分鐘比較日照與樹蔭下的草色。免費散步，春天遇到流蘇開花可看落花，不折枝。</li>
+      <li><a href="/attractions/daping-red-bridge">大平紅橋</a><br />開車預留 10–20 分鐘，依紅橋指標步行再留 5–10 分鐘。上午用 15–25 分鐘從岸上看橋拱下的水流，外觀免預約。</li>
+      <li><a href="/attractions/sankeng-ecological-park">三坑自然生態公園</a><br />再開車約 10–20 分鐘到三坑堤防旁。午前沿開放湖岸走 40–60 分鐘，找水面倒影與岸邊植物的分界。一般散步免預約。</li>
+    </ol>
+    <p>不必為了靠近水鳥而走進草叢。若橋邊濕滑就略過第二站，遇雷雨則取消水岸活動。</p>
+    <p><a href="/guides/fringe-flower-season">流蘇賞花指南</a>　<a href="#choices">回選線表 ↑</a></p>
+  </section>
+  <section id="line-C">
+    <strong style="color:#195d88">C　水景線 · 3.5–4.5 小時</strong>
+    <h2>從灌溉池塘看向大壩</h2>
+    <p>想拍開闊水景，先在龍潭市區看池岸尺度，經十一份休息，再到大壩看山稜和庫水。龍潭位在內陸，這條線看的是池塘與水庫。</p>
+    <ol>
+      <li><a href="/attractions/longtan-tourist-pond">龍潭觀光大池</a><br />早上在龍潭大池選一小段公共池岸走 30–45 分鐘，散步免預約。把橋放進畫面作為尺度，毋須繞池一圈。</li>
+      <li><a href="/#visit">石門大草坪</a><br />開車預留 20–35 分鐘到十一份。近午在免費草坪歇腳 25–40 分鐘，另留半小時吃飯。這裡看不到壩頂全景。</li>
+      <li><a href="/attractions/shimen-reservoir">石門水庫壩頂</a><br />午後開車預留 20–35 分鐘，導航設石門水庫壩頂，沿開放動線停車。留 45–65 分鐘看壩體與水面。人員免入園費，車輛原則上收費。</li>
+    </ol>
+    <p>壩頂至中線管制站的中線道路依公告封閉至 2028 年 6 月 24 日，行程避開此段。出發前重查管制，若壩頂無法進入就把時間留給大池。</p>
+    <p><a href="https://www.wra.gov.tw/wranb/News_Content.aspx?n=36753&amp;s=198601">中線道路公告</a>　<a href="https://www.wra.gov.tw/wranb/cp.aspx?n=42763">水庫入園規定</a>　<a href="#choices">回選線表 ↑</a></p>
+  </section>
+  <section id="line-D">
+    <strong style="color:#784587">D　親子線 · 2.5–3.5 小時</strong>
+    <h2>把跑跳放在最後一站</h2>
+    <p>適合午睡前想收隊的家庭。先牽手看池水，再玩找房子的遊戲，最後在草地放慢步調。</p>
+    <ol>
+      <li><a href="/attractions/longtan-tourist-pond">龍潭觀光大池</a><br />早上從龍潭大池出發，只走靠陸側的一段，留 20–30 分鐘看橋。公共池岸散步免預約，行程不含戲水設施。</li>
+      <li><a href="/attractions/shiyifen-cultural-park">十一份觀光文化園區</a><br />開車約 20–35 分鐘到十一份，上午留 20–30 分鐘在公共街道找兩扇不同的窗。看外觀不用訂票，別走入私宅。</li>
+      <li><a href="/#visit">石門大草坪</a><br />沿開放道路步行約 5–15 分鐘到草坪，近午留 40–60 分鐘吃自備冷食、收拾垃圾。一般休閒免費，推車不得進草坪區。</li>
+    </ol>
+    <p>先安排大人照看推車，無人輪替就留在允許通行的外圍。回停車點再留 15 分鐘，孩子累了可跳過找窗戶。</p>
+    <p><a href="/guides/family-picnic">親子野餐指南</a>　<a href="#choices">回選線表 ↑</a></p>
+  </section>
+  <section id="line-E">
+    <strong style="color:#865100">E　鄉野線 · 3–4 小時</strong>
+    <h2>從三坑街屋一路看到五拱橋</h2>
+    <p>適合喜歡客庄街景與老橋的人。從三坑出發，沿大漢溪一帶向南，收在大平紅橋。若住十一份，可先開車約 10–20 分鐘到老街。</p>
+    <ol>
+      <li><a href="/attractions/sankeng-old-street">三坑老街</a><br />上午先逛三坑老街，從黑白洗走向永福宮，留 35–50 分鐘看街屋。公共街巷免預約，買粄食另計，店休時改看建築。</li>
+      <li><a href="/attractions/sankeng-ecological-park">三坑自然生態公園</a><br />開車預留 10–20 分鐘換到生態公園，午前留 30–45 分鐘走堤旁開放路段。散步免預約，另留 40 分鐘用餐休息。</li>
+      <li><a href="/attractions/daping-red-bridge">大平紅橋</a><br />午後開車約 10–20 分鐘，再依指標步行 5–10 分鐘。留 20–30 分鐘數紅磚橋的五道拱，外觀免預約。</li>
+    </ol>
+    <p>每段分開導航，汽車別開進鐵馬道。紅橋附近找不到合法車位就提早結束，不在窄巷候車。</p>
+    <p><a href="https://travel.tycg.gov.tw/zh-tw/travel/tour/174">桃園觀光的三坑遊程</a>　<a href="#choices">回選線表 ↑</a></p>
+  </section>
+  <section>
+    <h2>出門前，先查回程和天氣</h2>
+    <p>打開<a href="https://www.cwa.gov.tw/V8/C/W/Town/index.html">中央氣象署鄉鎮預報</a>選桃園市龍潭區。夏季早點走，雷雨時進入安全建築物，避開孤樹和水邊。春季賞花若遇人潮，可縮短草地停留，改走宿舍街廓。</p>
+    <p>搭<a href="https://travel.tycg.gov.tw/zh-tw/traffic/shihmen/">台灣好行大龍門線</a>可備零錢或悠遊卡。先存回程班表與站牌截圖，再用<a href="https://ebus.tycg.gov.tw/ebus/travel-planner">桃園公車動態</a>確認方向。小店備現金，刷卡先問店家。海外旅客請核對入境文件，離線備份保險與住宿資訊。</p>
+    <p>一般散步無須預訂套票。若需包車，約車時就講清楚最後上車點，尤其要分開說明石門大草坪和水庫壩頂。</p>
+  </section>
+  <section>
+    <h2>常見問題</h2>
+    <h3>沒有車，哪一條最容易走？</h3>
+    <p>選 A 線，先確認當日班次停靠「北水局（石門大草坪）」，下車後走到宿舍街廓再往回逛。不要把石門車站（壩頂）當成草坪站。</p>
+    <h3>週一到週五能停在辦公廳前嗎？</h3>
+    <p>要看是否為上班日。上班日不供一般遊客停放，非上班日民眾可於 08:00–18:00 使用，不得過夜。詳見<a href="https://www.wra.gov.tw/wranb/cp.aspx?n=36849">停車場規定</a>和<a href="/transport">交通指南</a>。</p>
+    <h3>推車、腳踏車或遮陽帳能帶上草地嗎？</h3>
+    <p>嬰兒推車、腳踏車與滑板等輪具禁止進入草坪區，未經許可不得搭棚帳。也禁止營火、野炊與夜宿。請帶走垃圾。</p>
+    <h3>辦團體活動也能直接到場嗎？</h3>
+    <p>一般休閒運動免申請。需要申請場地的活動須於七日前向北區水資源分署秘書室提出，等核可再安排。詳見<a href="https://www.wra.gov.tw/wranb/cp.aspx?n=36819">十一份辦公區場地使用管理要點</a>。</p>
+    <h3>只有一小時還能去水庫嗎？</h3>
+    <p>若已在草坪，建議把這一小時留給草坪和集福宮。要看大壩就另排 C 線，預留進出管制站與停車時間。</p>
+  </section>
+</main>
+<Footer />
+</body>
+</html>
+<style>
+  main {max-width:52rem;padding-block:7rem 3rem;line-height:1.9;overflow-wrap:anywhere}
+  h1,h2,h3 {font-weight:800;line-height:1.35;margin:1rem 0}
+  h1 {font-size:clamp(1.85rem,5vw,3.2rem);letter-spacing:-.035em}
+  h2 {font-size:1.55rem}
+  h3 {font-size:1.15rem;margin-top:1.7rem}
+  section,figure,nav {margin-top:2rem}
+  section,nav a {background:#ffffffbf;border-radius:1.5rem;padding:clamp(1rem,4vw,2rem)}
+  main a {text-decoration:underline;color:#334c34;font-weight:750}
+  nav a {display:block;padding:.8rem 1.2rem;margin:.65rem 0;text-decoration:none}
+  nav a:hover {background:#e6ebdd}
+  nav span {display:block;font-weight:500}
+  ol {list-style:decimal;padding-left:1.4rem}
+  p,li,figcaption {margin-block:.8rem}
+  .map {overflow-x:auto;border-radius:1.4rem;background:#fffaf0}
+  .map img {width:100%;min-width:660px;max-width:none;height:auto}
+  :global(html) {scroll-padding-block:6rem}
+  :global(:focus-visible) {outline:3px solid #a44724;outline-offset:3px;box-shadow:0 0 0 3px white}
+  @media(max-width:767px) { :global(footer + div.fixed) {position:static;padding:0 12px 16px} }
+</style>

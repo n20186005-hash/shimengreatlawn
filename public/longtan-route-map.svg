@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="800" viewBox="0 0 660 800" lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">石門大草坪與龍潭五條路線</title>
+<desc id="desc">左上是龍潭大池，中央是十一份，右側有三坑與紅橋，南邊是水庫。虛線只表示站序。</desc>
+<rect width="660" height="800" rx="26" fill="#fffaf0"/>
+<g fill="#e2ecd4"><path d="M32 289Q85 181 178 193T374 265Q399 383 204 410T32 289Z"/><path d="M385 105Q426 37 550 121T603 305L555 384Q493 434 407 381T385 105Z"/></g>
+<g fill="#b8dce2"><ellipse cx="99" cy="85" rx="55" ry="23"/><ellipse cx="551" cy="221" rx="40" ry="25"/><path d="M463 493Q533 477 553 517T654 516V569H418Q451 550 463 493Z"/></g>
+<g stroke="#58704c" fill="none" stroke-linecap="round" stroke-width="3"><path d="M44 452l38-56 34 56m-20-30 22-33 41 63M588 80V31l-8 18 8-5 8 5-8-18M122 297v-41m0 28-15-15m15 10 12-12"/><circle cx="122" cy="259" r="26"/></g>
+<g stroke="#9f5036" stroke-width="4" fill="none"><path d="M392 465h90m-90 15q9-24 18 0q9-24 18 0q9-24 18 0q9-24 18 0q9-24 18 0"/></g>
+<g font-family="system-ui,sans-serif" font-size="18" fill="#243929" font-weight="700">
+<text x="30" y="36">桃園・龍潭　｜　五線選遊</text><text x="579" y="104">北</text>
+<path d="M205 210 Q275 213 310 288 Q290 338 234 337" fill="none" stroke="#923f28" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+<path d="M28 610h48" stroke="#923f28" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="89" y="616" fill="#923f28">A 人文　十一份宿舍 → 石門大草坪 → 集福宮</text>
+<path d="M310 288 Q420 300 437 398 Q455 263 545 225" fill="none" stroke="#216342" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+<path d="M28 646h48" stroke="#216342" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="89" y="652" fill="#216342">B 生態　石門大草坪 → 大平紅橋 → 三坑自然生態公園</text>
+<path d="M99 85 Q305 90 310 288 C320 445 364 490 492 510" fill="none" stroke="#195d88" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+<path d="M28 682h48" stroke="#195d88" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="89" y="688" fill="#195d88">C 水景　龍潭大池 → 石門大草坪 → 石門水庫壩頂</text>
+<path d="M99 85 Q91 180 205 210 Q223 280 310 288" fill="none" stroke="#784587" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+<path d="M28 718h48" stroke="#784587" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="89" y="724" fill="#784587">D 親子　龍潭大池 → 十一份宿舍 → 石門大草坪</text>
+<path d="M437 135 Q543 141 545 225 Q570 365 437 398" fill="none" stroke="#865100" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+<path d="M28 754h48" stroke="#865100" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="89" y="760" fill="#865100">E 鄉野　三坑老街 → 三坑自然生態公園 → 大平紅橋</text>
+<circle cx="205" cy="210" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="205" y="242" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">十一份宿舍</text>
+<circle cx="310" cy="288" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="310" y="320" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">石門大草坪</text>
+<circle cx="234" cy="337" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="234" y="369" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">集福宮</text>
+<circle cx="437" cy="398" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="437" y="430" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">大平紅橋</text>
+<circle cx="545" cy="225" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="545" y="257" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">三坑自然生態公園</text>
+<circle cx="437" cy="135" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="437" y="167" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">三坑老街</text>
+<circle cx="99" cy="85" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="99" y="117" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">龍潭大池</text>
+<circle cx="492" cy="510" r="9" fill="#fff" stroke="#263e2b" stroke-width="4"/>
+<text x="492" y="542" text-anchor="middle" paint-order="stroke" stroke="#fffaf0" stroke-width="6">石門水庫壩頂</text>
+<text x="31" y="551">示意圖・無比例尺</text><text x="31" y="576">十一份地標放大，虛線不代表道路。</text>
+</g></svg>

@@ -25,6 +25,9 @@ self.addEventListener('fetch', (event) => {
   // 僅處理同源請求；Google Analytics / 地圖等跨域請求直接放行
   if (url.origin !== self.location.origin) return;
 
+  // 五線地圖離線時不回傳舊首頁，亦不快取路線圖。
+  if (['/longtan-route-map', '/longtan-route-map/', '/longtan-route-map.html', '/longtan-route-map/index', '/longtan-route-map/index/', '/longtan-route-map/index.html', '/longtan-route-map.svg'].includes(url.pathname)) return;
+
   // HTML 導覽：network-first，離線時退回快取的首頁
   if (request.mode === 'navigate') {
     event.respondWith(
